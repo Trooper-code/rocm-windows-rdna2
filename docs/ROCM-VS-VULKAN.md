@@ -28,9 +28,9 @@ The long-context gap comes from **Vulkan's Flash Attention kernel being slow on 
 
 | File | Type | Size |
 |---|---|---:|
-| `L3.2-Rogue-Creative-Instruct-Uncensored-Abliterated-7B-D_AU-Q4_k_s.gguf` | 7B dense, Q4_K_S | 4.07 GB |
-| `Huihui-Qwen3-14B-abliterated-v2.Q4_K_M.gguf` | 14B dense, Q4_K_M | 8.38 GB |
-| `gemma-4-26B-A4B-it-ultra-uncensored-heretic.i1-IQ3_S.gguf` | 26B MoE (4B active), IQ3_S | 11.38 GB |
+| `L3.2-Rogue-Creative-Instruct-7B-D_AU-Q4_k_s.gguf` | 7B dense, Q4_K_S | 4.07 GB |
+| `Huihui-Qwen3-14B--v2.Q4_K_M.gguf` | 14B dense, Q4_K_M | 8.38 GB |
+| `gemma-4-26B-A4B-it-.i1-IQ3_S.gguf` | 26B MoE (4B active), IQ3_S | 11.38 GB |
 | `Qwen3-Coder-30B-A3B-Instruct-UD-IQ3_XXS.gguf` | 30B MoE (3B active), IQ3_XXS | 11.97 GB |
 
 All layers on the GPU (`-ngl all`), f16 KV cache, reasoning off, temperature 0, seed 42.
